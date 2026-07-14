@@ -1,0 +1,15 @@
+# Python scripts and logs
+*.py
+gen_*.txt
+gen_error.txt
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

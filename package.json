@@ -1,0 +1,12 @@
+{
+  "name": "teacher-quiz-web",
+  "version": "1.0.0",
+  "description": "教师资格证刷题Web应用",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo 'Static site, no build needed'"
+  },
+  "keywords": ["教师资格证", "刷题", "考试"],
+  "author": "",
+  "license": "MIT"
+}
